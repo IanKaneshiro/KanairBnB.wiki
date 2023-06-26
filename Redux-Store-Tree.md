@@ -1,6 +1,6 @@
 # Redux Store Tree
 
-````
+````Javascript
 state = {
   user: {
     id(pin):1
