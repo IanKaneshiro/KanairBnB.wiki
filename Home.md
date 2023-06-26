@@ -1,4 +1,9 @@
 # Welcome to the KanairBnb wiki!
-Check out the live site here: [KanairBnB]( https://ians-kanairbnb.onrender.com)
+Check out the live site [here]( https://ians-kanairbnb.onrender.com)
 
-KanairBnB is a clone of the website [AirBnB](https://www.airbnb.com/)
+KanairBnB is website where users can rent homes and rent out there own homes as well. Based on [AirBnB](https://www.airbnb.com/)
+
+
+## Index
+* [React Components](https://github.com/IanKaneshiro/KanairBnB/wiki/React-Components)
+* 
