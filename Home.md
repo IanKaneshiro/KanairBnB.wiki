@@ -6,4 +6,4 @@ KanairBnB is website where users can rent homes and rent out there own homes as 
 
 ## Index
 * [React Components](https://github.com/IanKaneshiro/KanairBnB/wiki/React-Components)
-* 
+* [Database Schema](https://github.com/IanKaneshiro/KanairBnB/wiki/Database-Schema)
