@@ -16,8 +16,6 @@ KanairBnB is website that connects users to rental homes, while also offering ho
 
 
 ## Know Issues
-1. When adding a review, need to manually refresh the page to show updated information.
-
 2. Can add multiple preview images.
 
 3. Need to limit the amount of images displayed on the spot details page.
