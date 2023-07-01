@@ -29,3 +29,5 @@ KanairBnB is website that connects users to rental homes, while also offering ho
 8. Better align navbar to match AirBnB's style
 
 9. Lots of bugs with reviews
+
+10. Error handling in create/update spots. Currently allows to submit images if all other fields are valid. This is due to the images and spot being two different post request
