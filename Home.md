@@ -11,6 +11,10 @@ KanairBnB is website that connects users to rental homes, while also offering ho
 * [API Documentation](https://github.com/IanKaneshiro/KanairBnB/wiki/API-Documentation)
 * [Redux Store Tree](https://github.com/IanKaneshiro/KanairBnB/wiki/Redux-Store-Tree)
 
+
+***
+
+
 ## Know Issues
 1. When adding a review, need to manually refresh the page to show updated information.
 
