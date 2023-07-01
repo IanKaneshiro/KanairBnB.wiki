@@ -27,3 +27,5 @@ KanairBnB is website that connects users to rental homes, while also offering ho
 7. Make the design style consistent across entire app. 
 
 8. Better align navbar to match AirBnB's style
+
+9. Lots of bugs with reviews
