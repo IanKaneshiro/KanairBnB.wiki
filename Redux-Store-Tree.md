@@ -69,6 +69,18 @@ const state = {
         previewImage: "demoimg.jpg",
     }
   },
+  reviews: {
+    8: {
+      id:8,
+      spotId:4,
+      userId:5,
+      review:"An incredible experience. The Sanctum Sanctorum is a mystical abode like no other.",
+      stars:5,
+      createdAt:"2023-07-16T04:00:42.000Z",
+      updatedAt:"2023-07-16T04:00:42.000Z",
+
+    }
+  }
 };
 ````
 
