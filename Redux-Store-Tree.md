@@ -34,21 +34,21 @@ const state = {
         previewImage: "demoimg.jpg",
     },
     currentSpot: {
-        id:2
-        ownerId:4
-        address:"890 5th Ave"
-        city:"New York"
-        state:"NY"
-        country:"United States of America"
-        lat:40.7677
-        lng:-73.9693
-        name:"Avengers Tower"
-        description:"The headquarters of the Earth's mightiest heroes"
-        price:2500
+        id:2,
+        ownerId:4,
+        address:"890 5th Ave",
+        city:"New York",
+        state:"NY",
+        country:"United States of America",
+        lat:40.7677,
+        lng:-73.9693,
+        name:"Avengers Tower",
+        description:"The headquarters of the Earth's mightiest heroes",
+        price:2500,
         createdAt: "2023-06-25T18:03:54.000Z",
         updatedAt: "2023-06-25T18:03:54.000Z",
-        numReviews:2
-        avgRating:4
+        numReviews:2,
+        avgRating:4,
     },
     userSpots: {
       1: {
