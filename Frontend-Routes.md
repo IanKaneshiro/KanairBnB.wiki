@@ -6,8 +6,11 @@
 ## Spot Details
 ``/spots/:spotId``
 
-## Create a new Spot
+## Create Spot
 ``/spots/new``
 
 ## Manage Spots
 ``/spots/me``
+
+## Manage Reviews 
+``/reviews/me``
