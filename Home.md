@@ -12,22 +12,3 @@ KanairBnB is website that connects users to rental homes, while also offering ho
 * [Redux Store Tree](https://github.com/IanKaneshiro/KanairBnB/wiki/Redux-Store-Tree)
 
 ***
-
-## Know Issues
-1. Can add multiple preview images.
-
-3. Need to limit the amount of images displayed on the spot details page.
-
-4. Implement AWS or Clodify to add/update multiple images upon submission.
-
-5. Need to fix layouts to resize better and work more seamlessly on mobile.
-
-6. Need to add tooltip to landing page
-
-7. Make the design style consistent across entire app. 
-
-8. Better align navbar to match AirBnB's style
-
-9. Lots of bugs with reviews
-
-10. Error handling in create/update spots. Currently allows to submit images if all other fields are valid. This is due to the images and spot being two different post request
