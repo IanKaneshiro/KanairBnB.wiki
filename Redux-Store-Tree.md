@@ -50,7 +50,7 @@ const state = {
         numReviews:2
         avgRating:4
     },
-    UserSpots: {
+    userSpots: {
       1: {
         id: 1,
         ownerId: 2,
