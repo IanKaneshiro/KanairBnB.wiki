@@ -80,6 +80,19 @@ const state = {
       updatedAt:"2023-07-16T04:00:42.000Z",
 
     }
+  },
+  images: {
+    previewImage: {
+       id:1,
+       url:"https://s.yimg.com/uu/api/res/1.2/Y.jpg",
+       preview: true,
+    },
+    images: {
+     1: {
+       id:1,
+       url:"https://media.architecturaldigest.com/photos/6228fa1eb39072781eaf9e39/master/w_1280,c_limit/FBT1XK.jpg",
+       preview:false
+     }
   }
 };
 ````
