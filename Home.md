@@ -1,7 +1,7 @@
 # Welcome to the KanairBnb wiki!
 Check out the live site [here]( https://ians-kanairbnb.onrender.com)
 
-KanairBnB is website that connects users to rental homes, while also offering home owners the opportunity to rent out their own properties. Inspired by [AirBnB](https://www.airbnb.com/)
+KanairBnB is website that connects users to rental homes, while also offering home owners the opportunity to rent out their own properties. Inspired by AirBnB
 
 
 ## Index
